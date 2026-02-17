@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Said EL MAAROUFI | Développeur Full Stack</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SM<span>.</span></div>
+        <div class="menu-toggle" id="mobile-menu" onclick="document.querySelector('nav ul').classList.toggle('active')">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul>
+            <li><a href="#about" onclick="document.querySelector('nav ul').classList.remove('active')">À propos</a></li>
+            <li><a href="#skills" onclick="document.querySelector('nav ul').classList.remove('active')">Compétences</a></li>
+            <li><a href="#projects" onclick="document.querySelector('nav ul').classList.remove('active')">Projets</a></li>
+            <li><a href="#contact" onclick="document.querySelector('nav ul').classList.remove('active')">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <div class="hero">
+            <h1>Said <span>EL MAAROUFI</span></h1>
+            <p>22 ans | Étudiant en Développement Web Full Stack à l'ISAG</p>
+            <div class="cta">
+                <a href="#contact" class="btn-primary">Me contacter</a>
+                <a href="https://github.com/Said-El-Maaroufi" target="_blank" class="btn-secondary">Mon GitHub</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>À propos</h2>
+        <p>Actuellement en formation Full Stack à l’<strong>ISAG (OFPPT)</strong>, je possède une vision globale du cycle de développement web, de la modélisation UML au déploiement. Je recherche un stage pour mettre mon expertise en <strong>Laravel, React</strong> et méthodologies Agiles au service de vos projets.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Compétences Techniques</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Développement</h3>
+                <p>HTML5, CSS3, JavaScript (ES6+), PHP, Python</p>
+            </div>
+            <div class="skill-card">
+                <h3>Frameworks</h3>
+                <p>React, Laravel, Bootstrap</p>
+            </div>
+            <div class="skill-card">
+                <h3>Bases de données</h3>
+                <p>MySQL (Modélisation UML, Requêtes complexes)</p>
+            </div>
+            <div class="skill-card">
+                <h3>Méthodologie & Outils</h3>
+                <p>UML, Agile (Scrum), Git, GitHub, Trello</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Mes Travaux</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Projets Full Stack</h3>
+                <p>Développement d'applications web avec Laravel et React. Gestion du cycle complet de la conception UML au déploiement.</p>
+                <br>
+                <a href="https://github.com/Said-El-Maaroufi" target="_blank" style="color: var(--primary); font-weight: bold; text-decoration: none;">Voir sur GitHub →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Travaillons ensemble</h2>
+        <p><strong>Localisation :</strong> CASABLANCA, AIN CHIFA</p>
+        <p><strong>Téléphone :</strong> +212 6 65 65 24 71</p>
+        <p><strong>Email :</strong> mr.elmaaroufisaid@gmail.com</p>
+        <div class="cta" style="margin-top: 20px;">
+            <a href="https://www.linkedin.com/in/said-elmaaroufi-870848322?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="btn-secondary" style="color: white; border-color: white;">Mon LinkedIn</a>
+        </div>
+        <br><br>
+        <p>&copy; 2024 Said EL MAAROUFI - Développeur Full Stack</p>
+    </footer>
+
+</body>
+</html>
